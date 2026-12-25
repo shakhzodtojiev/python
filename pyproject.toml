@@ -1,0 +1,6 @@
+[project]
+name = "python-starter"
+version = "0.1.0"
+description = "A starter project for learning and experimenting with Python."
+requires-python = ">=3.11"
+dependencies = []
