@@ -31,4 +31,5 @@ Python 3.11 or newer must be installed: https://www.python.org/downloads/
 ## Documentation
 
 - Python learning resources in Uzbek: [docs/python-uzbek-resources.md](docs/python-uzbek-resources.md)
+- File naming rules and best practices: [docs/file-naming.md](docs/file-naming.md)
 - Virtual environment, pip and Django commands: [docs/django-commands.md](docs/django-commands.md)
