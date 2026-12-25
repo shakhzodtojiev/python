@@ -15,3 +15,7 @@ The program prints its greeting in Uzbek ("Salom" means "Hello").
 ## Requirements
 
 Python 3.11 or newer must be installed: https://www.python.org/downloads/
+
+## Documentation
+
+- Virtual environment, pip and Django commands: [docs/django-commands.md](docs/django-commands.md)
